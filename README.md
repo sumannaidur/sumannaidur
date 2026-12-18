@@ -1,27 +1,58 @@
-# Suman Naidu R
 
-Information Science and Engineering graduate (2025), Bengaluru. Seeking entry-level software QA, test automation and application support roles. Available for immediate joining.
+# Hi, I'm Suman Naidu R
 
-## Technical skills
-- Testing: functional, regression, integration, manual and API testing
-- Automation: Python, Selenium WebDriver, PyTest, Page Object Model
-- API and data: Postman, Swagger UI, REST APIs, SQL, MySQL, PostgreSQL
-- Programming and tools: Java fundamentals, Git, GitHub Actions, PowerShell
+### Junior QA Engineer | Manual Testing | Test Automation | API Testing
 
-## Experience
-**Fullstack Developer Intern — QODEASY.AI (Mar–Jul 2026)**
+Information Science and Engineering graduate with five months of internship experience in software development and testing. Interested in building reliable software through functional testing, automation, API validation and defect investigation.
 
-Worked on application testing, REST API validation, defect investigation and code fixes using Python, FastAPI and React.
+Bengaluru, India
 
-## Selected projects and verified evidence
+## Technical Skills
 
-**QA Automation Portfolio** — 28 automated tests passed (23 API and 5 Selenium UI) on a local e-commerce fixture; the historical live workflow was intentionally skipped. Includes Page Object Model, explicit waits, PyTest fixtures, negative and boundary tests, GitHub Actions, HTML and JUnit reports, and source-based defect reports.
+| Category | Skills |
+|---|---|
+| Software Testing | Manual, Functional, Regression, Integration, Smoke, Sanity, E2E Testing |
+| Test Automation | Python, Selenium WebDriver, PyTest, Page Object Model |
+| API Testing | Postman, Swagger UI, REST APIs, JSON Validation |
+| Programming | Python, Java, SQL |
+| Databases | MySQL, PostgreSQL |
+| Tools | Git, GitHub Actions, VS Code |
 
-**[Visual News Studio](https://github.com/sumannaidur/visual-news-studio)** — local-first video automation skill under development. [Verified CI run](https://github.com/sumannaidur/visual-news-studio/actions/runs/49334040757): repository integrity, focused regressions, synthetic render-to-publication checks and Windows installation. Development candidate, not a production-ready release.
+## Professional Experience
 
-**Emotion-Based Music Recommender** — final-year team project using Python, Flask, SQLite and external API integrations. Three offline checks passed: source compilation, route declarations and SQLite schema initialization. Live API integration is not verified.
+**Fullstack Developer Intern — QODEASY.AI**  
+March 2026 – July 2026
 
-The QA and music repository links are temporarily withheld from this profile while historical sensitive-data remediation remains outstanding. Portfolio tests and recent improvements were developed with AI assistance; test outcomes are limited to the recorded CI scope.
+- Performed functional, integration and regression testing.
+- Validated REST APIs using Postman and Swagger UI.
+- Investigated application defects and contributed code fixes.
+- Retested application changes across frontend and backend components.
 
-## Connect
-[LinkedIn](https://www.linkedin.com/in/sumannaidur-qa/)
+## Featured Projects
+
+### Selenium Automation Testing
+Python · Selenium WebDriver · PyTest
+
+E-commerce test automation covering search, filters, sorting, cart and wishlist workflows, with automated UI and API testing against a local test application.
+
+### [Visual News Studio](https://github.com/sumannaidur/visual-news-studio)
+Python · JavaScript · PowerShell · GitHub Actions
+
+An ongoing AI-assisted video automation project incorporating automated testing, CI/CD verification and runtime diagnostics.
+
+### Emotion-Based Music Recommender
+Python · Flask · DeepFace · Gemini AI · Librosa
+
+A final-year team project that recommends music based on facial, text and voice emotion inputs.
+
+## Education
+
+**B.E. in Information Science and Engineering**  
+APS College of Engineering | VTU  
+2021–2025 | CGPA: 7.44/10
+
+## Connect with Me
+
+- [LinkedIn](https://www.linkedin.com/in/sumannaidur-qa/)
+
+Open to entry-level software testing and QA engineering opportunities.
